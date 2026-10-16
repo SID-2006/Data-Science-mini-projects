@@ -14,6 +14,7 @@ A collection of hands-on data analysis and machine learning projects. Each proje
 | [Hypothesis Testing with Men's and Women's Soccer Matches](<Hypothesis Testing with Men's and Women's Soccer Matches/workspace/notebook.ipynb>) | Use statistical hypothesis testing to compare goal-scoring patterns in international soccer. |
 | [Investigating Netflix Movies](<Investigating Netflix Movies/workspace/notebook.ipynb>) | Explore a Netflix movie dataset and examine trends in its catalog. |
 | [Modeling Car Insurance Claim Outcomes](<Modeling Car Insurance Claim Outcomes/workspace/notebook.ipynb>) | Build a predictive model to estimate car insurance claim outcomes. |
+| [Predicting Movie Rental Durations](<Predicting Movie Rental Durations/workspace/notebook.ipynb>) | Engineer rental and movie features, then compare regression models to predict DVD rental duration. |
 | [Predictive Modeling for Agriculture](<Predictive Modeling for Agriculture/workspace/notebook.ipynb>) | Use soil measurements to predict suitable crops. |
 | [Visualizing the History of Nobel Prize Winners](<Visualizing the History of Nobel Prize Winners/workspace/notebook.ipynb>) | Explore Nobel Prize records and visualize patterns across years and categories. |
 
