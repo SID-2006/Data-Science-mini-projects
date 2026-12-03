@@ -9,6 +9,7 @@ A collection of hands-on data analysis and machine learning projects. Each proje
 | [Analyzing Crime in Los Angeles](<Analyzing Crime in Los Angeles/workspace/notebook.ipynb>) | Explore reported crime data to investigate patterns in incidents across Los Angeles. |
 | [Clustering Antarctic Penguin Species](<Clustering Antarctic Penguin Species/workspace/notebook.ipynb>) | Prepare penguin measurements and use K-means clustering to explore natural groupings. |
 | [Customer Analytics — Preparing Data for Modeling](<Customer Analytics-Preparing Data for Modeling/workspace/notebook.ipynb>) | Prepare customer data for downstream modeling, with a focus on efficient, analysis-ready data. |
+| [Detecting Cybersecurity Threats using Deep Learning](<Detecting Cybersecurity Threats using Deep Learning/notebook.ipynb>) | Use PyTorch deep learning to classify suspicious events in the BETH cybersecurity dataset. |
 | [Exploring Airbnb Market Trends](<Exploring Airbnb Market Trends/workspace/notebook.ipynb>) | Explore New York City Airbnb listings, prices, room types, and review activity. |
 | [Exploring NYC Public School Test Result Scores](<Exploring NYC Public School Test Result Scores/workspace/notebook.ipynb>) | Analyze SAT score data for New York City public high schools. |
 | [Hypothesis Testing with Men's and Women's Soccer Matches](<Hypothesis Testing with Men's and Women's Soccer Matches/workspace/notebook.ipynb>) | Use statistical hypothesis testing to compare goal-scoring patterns in international soccer. |
@@ -25,7 +26,7 @@ A collection of hands-on data analysis and machine learning projects. Each proje
 The notebooks use Python and Jupyter, along with common data-science libraries. Install the dependencies with:
 
 ```bash
-python -m pip install jupyter pandas numpy matplotlib seaborn scikit-learn pingouin statsmodels openpyxl
+python -m pip install jupyter pandas numpy matplotlib seaborn scikit-learn pingouin statsmodels openpyxl torch torchmetrics
 ```
 
 Some libraries are only needed for particular projects. If a notebook reports a missing package, install that package in the same Python environment used to run Jupyter.
@@ -39,16 +40,23 @@ cd "Analyzing Crime in Los Angeles/workspace"
 jupyter lab notebook.ipynb
 ```
 
-Running from the project workspace ensures relative paths to its datasets and images resolve correctly. Other projects follow the same layout; the Airbnb and Nobel Prize projects also keep some data in a `data` subfolder.
+Running from the project workspace ensures relative paths to its datasets and images resolve correctly. Most projects follow this layout; the Airbnb and Nobel Prize projects also keep some data in a `data` subfolder, while the cybersecurity project keeps its notebook and assets directly in the project folder.
 
 ## Repository structure
 
 ```text
+# Most projects
 <project>/
 └── workspace/
     ├── notebook.ipynb
     ├── data files (CSV, TSV, or XLSX)
     └── supporting images
+
+# Cybersecurity project
+<project>/
+├── notebook.ipynb
+├── data files (CSV)
+└── supporting images and documentation
 ```
 
 Each project is independent, so you can explore or run one without needing to work through the others.
