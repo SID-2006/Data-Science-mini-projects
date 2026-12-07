@@ -6,6 +6,7 @@ A collection of hands-on data analysis and machine learning projects. Each proje
 
 | Project | What it explores |
 | --- | --- |
+| [Analyzing Car Reviews with LLMs](<Analyzing Car Reviews with LLMs/workspace/notebook.ipynb>) | Use Hugging Face models to classify car-review sentiment, answer questions, summarize reviews, and translate text. |
 | [Analyzing Crime in Los Angeles](<Analyzing Crime in Los Angeles/workspace/notebook.ipynb>) | Explore reported crime data to investigate patterns in incidents across Los Angeles. |
 | [Clustering Antarctic Penguin Species](<Clustering Antarctic Penguin Species/workspace/notebook.ipynb>) | Prepare penguin measurements and use K-means clustering to explore natural groupings. |
 | [Customer Analytics — Preparing Data for Modeling](<Customer Analytics-Preparing Data for Modeling/workspace/notebook.ipynb>) | Prepare customer data for downstream modeling, with a focus on efficient, analysis-ready data. |
@@ -27,7 +28,7 @@ A collection of hands-on data analysis and machine learning projects. Each proje
 The notebooks use Python and Jupyter, along with common data-science libraries. Install the dependencies with:
 
 ```bash
-python -m pip install jupyter pandas numpy matplotlib seaborn scikit-learn pingouin statsmodels openpyxl torch torchmetrics torchvision pillow
+python -m pip install jupyter pandas numpy matplotlib seaborn scikit-learn pingouin statsmodels openpyxl torch torchmetrics torchvision pillow transformers evaluate
 ```
 
 Some libraries are only needed for particular projects. If a notebook reports a missing package, install that package in the same Python environment used to run Jupyter.
